@@ -11,6 +11,8 @@ imgCvtGrayIntToDouble:
     ; R8 = total number of pixels
 
     XOR R9, R9
+    ; Optimization: Load divisor into XMM1 once before the loop
+    MOVSD XMM1, [rel divisor]
 
 convert_loop:
     CMP R9, R8
@@ -18,10 +20,11 @@ convert_loop:
 
     ; Read integer pixel and convert to double
     MOVZX EAX, byte [RCX + R9]
+    XORPD XMM0, XMM0
     CVTSI2SD XMM0, EAX
 
     ; Divide by 255.0
-    DIVSD XMM0, [rel divisor]
+    DIVSD XMM0, XMM1
 
     ; Store the converted double
     MOVSD [RDX + R9*8], XMM0
