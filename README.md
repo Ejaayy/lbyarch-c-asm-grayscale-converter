@@ -93,4 +93,4 @@ All measurements were recorded using the **Release | x64** build configuration. 
 
 ## Walkthrough Video
 
-* [Insert Video Link Here]
+* https://drive.google.com/file/d/19AUNJWp6VAwMD9oCf-7Y4xlIwusKYGlg/view?usp=sharing
