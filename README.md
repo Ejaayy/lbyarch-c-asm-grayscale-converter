@@ -24,14 +24,18 @@ where i is the integer pixel value and f is the resulting double-precision pixel
 
 ---
 
+
 ## How to Build and Run
 
+**Prerequisites:** Windows, Visual Studio 2022 (Desktop development with C++), and NASM.
+
 1. Open `GrayscaleConverter.sln` in Visual Studio.
-2. Set the solution configuration to `Release` and platform to `x64`.
-3. Build (`Ctrl + Shift + B`).
-4. Run (`Ctrl + F5`).
-5. Enter the image `height` and `width`, choose Mode `1` (Manual Input) or Mode `2` (Random Input), and enter pixel values if using manual mode.
-6. After checking the user input, the program automatically executes the 30-trial benchmarks for 10\*10, 100\*100, and 1000\*1000 images.
+2. Ensure the NASM path under `grayscale.asm` → **Properties → Custom Build Tool → General → Command Line** matches your installation. The project currently uses `C:\Program Files (x86)\SASM\NASM\nasm.exe`.
+3. Set the solution configuration to `Release` and platform to `x64`.
+4. Build (`Ctrl + Shift + B`) and run (`Ctrl + F5`).
+5. Enter the image height and width, then choose Mode `1` (Manual Input) or Mode `2` (Random Input).
+6. The program converts the image, verifies correctness, and automatically runs 30-trial assembly benchmarks for `10×10`, `100×100`, and `1000×1000` images.
+
 
 ---
 
