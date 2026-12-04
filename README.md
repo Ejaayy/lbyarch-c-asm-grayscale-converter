@@ -1,4 +1,5 @@
 # Grayscale Image Converter (C + x86-64 Assembly)
+By Edriene James Paingan & Franz Magbitang S30D
 
 This project converts grayscale image pixel values from 8-bit unsigned integers (`uint8_t`, range `0` to `255`) to double-precision floating-point values (`double`, range `0.0` to `1.0`) using C for I/O, memory management, and validation, and x86-64 NASM assembly with scalar SIMD instructions for the conversion kernel.
 
