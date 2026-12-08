@@ -99,3 +99,7 @@ All measurements were recorded using the **Release | x64** build configuration. 
 ## Walkthrough Video
 
 * https://drive.google.com/file/d/19AUNJWp6VAwMD9oCf-7Y4xlIwusKYGlg/view?usp=sharing
+
+## Working Backup Video Link
+
+* https://drive.google.com/file/d/1lLs84acm-BCZWB_v0hNvfnGdST_vMDM0/view?usp=sharing
